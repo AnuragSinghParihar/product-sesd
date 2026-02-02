@@ -14,8 +14,6 @@ This project is a production-ready backend API for managing **products**, built 
   - **Filtering** by category, price range, and stock status.
   - **Sorting** by name, price, or created date.
   - **Pagination** with `page` and `limit`.
-- **Validation**
-  - Request validation using **Zod** for body and query parameters.
 - **Authentication**
   - **JWT-based** authentication with a demo login endpoint.
   - Protected product routes via auth middleware.
@@ -30,7 +28,6 @@ This project is a production-ready backend API for managing **products**, built 
 - Node.js
 - Express (v5)
 - TypeScript
-- Zod (validation)
 - JSON Web Tokens (JWT)
 
 ### Getting Started
